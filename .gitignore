@@ -1,0 +1,31 @@
+﻿# Ignore Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore model weights and serialized objects
+*.pkl
+*.h5
+*.pt
+*.pth
+
+# Ignore logs, temporary files, and archives
+*.log
+*.tmp
+*.zip
+*.tar
+*.gz
+
+# Ignore OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ignore virtual environments
+venv/
+env/
